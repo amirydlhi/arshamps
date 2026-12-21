@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f1ee">
+  <meta name="description" content="فروشگاه تخصصی کنسول بازی، لوازم جانبی و مقایسه محصولات arsham.ps">
+  <title>arsham.ps | Console & Gaming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topline">
+      <div class="site-wrap topline-inner">
+        <span>ارسال به سراسر ایران · ضمانت اصالت کالا</span>
+        <span>پشتیبانی: ۰۲۱-۹۱۰۰۰۰۰۰</span>
+      </div>
+    </div>
+    <div class="site-wrap header-inner">
+      <a class="brand" href="#home" aria-label="صفحه اصلی arsham.ps">
+        <img src="assets/arsham-profile.png" alt="تصویر پروفایل arsham.ps" class="brand-avatar">
+        <span class="brand-name">arsham<span>.ps</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="ناوبری اصلی">
+        <a href="#products?kind=console">کنسول‌های خانگی</a>
+        <a href="#products?kind=handheld">کنسول‌های دستی</a>
+        <a href="#products?kind=accessory">لوازم جانبی</a>
+        <a href="#compare">مقایسه کنسول‌ها</a>
+        <a href="#products">همه محصولات</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-button" id="search-open" aria-label="جستجو" title="جستجو">
+          <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="tool-button count-tool" href="#compare" aria-label="مقایسه محصولات" title="مقایسه">
+          <svg viewBox="0 0 24 24"><path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4"></path></svg>
+          <b id="compare-count"></b>
+        </a>
+        <a class="tool-button count-tool" href="#cart" aria-label="سبد خرید" title="سبد خرید">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 13h-13zM9 7V5a3 3 0 0 1 6 0v2"></path></svg>
+          <b id="cart-count"></b>
+        </a>
+        <button class="tool-button menu-button" id="menu-open" aria-label="باز کردن منو">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel site-wrap" id="search-panel">
+      <input id="search-input" type="search" placeholder="نام محصول یا برند را جستجو کنید..." autocomplete="off">
+      <button class="dark-button" id="search-submit">جستجو</button>
+    </div>
+    <nav class="mobile-nav site-wrap" id="mobile-nav" aria-label="منوی موبایل">
+      <a href="#products?kind=console">کنسول‌های خانگی</a>
+      <a href="#products?kind=handheld">کنسول‌های دستی</a>
+      <a href="#products?kind=accessory">لوازم جانبی</a>
+      <a href="#compare">مقایسه کنسول‌ها</a>
+      <a href="#products">همه محصولات</a>
+    </nav>
+  </header>
+
+  <main id="app"><div class="loading">در حال آماده‌سازی فروشگاه…</div></main>
+
+  <footer class="site-footer">
+    <div class="site-wrap footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home"><img src="assets/arsham-profile.png" alt="" class="brand-avatar"><span class="brand-name">arsham<span>.ps</span></span></a>
+        <p>تجربه‌ای مطمئن برای انتخاب و خرید دنیای گیمینگ.</p>
+      </div>
+      <div><h3>دسترسی سریع</h3><a href="#products">همه محصولات</a><a href="#compare">مقایسه کنسول‌ها</a><a href="#cart">سبد خرید</a></div>
+      <div><h3>خدمات مشتریان</h3><span>ضمانت اصالت کالا</span><span>ارسال سراسری</span><span>مشاوره پیش از خرید</span></div>
+      <div><h3>ارتباط با ما</h3><span>پشتیبانی: ۰۲۱-۹۱۰۰۰۰۰۰</span><span>شنبه تا پنجشنبه · ۱۰ تا ۲۰</span></div>
+    </div>
+    <div class="copyright">© تمامی حقوق برای arsham.ps محفوظ است.</div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
